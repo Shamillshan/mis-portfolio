@@ -1,5 +1,5 @@
 ### mis-portfolio
-MIS and data analysis projects: Excel, Power BI and SQL
+MIS and Data analysis projects: Excel, Power BI and SQL
 
 MIS and Data Analysis Portfolio
 
